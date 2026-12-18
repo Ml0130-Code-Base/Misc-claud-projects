@@ -1,0 +1,9 @@
+# Downloads and derived data are regenerable and large (GTFS, LODES)
+data/raw/
+data/clean/
+
+# Local Python environment
+.venv/
+
+# Local settings (keys); .env.example is committed
+.env

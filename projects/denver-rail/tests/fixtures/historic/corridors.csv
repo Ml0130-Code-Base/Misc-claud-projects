@@ -1,0 +1,4 @@
+corridor_id,name,routes_1946,modern_routes,rail_brt_status,verdict_text,verdict_class
+seventeenth,17th Ave,27|47,20,none,Leave it,leave
+broadway,Broadway,3,0,BRT planned,Next in line,next-candidate
+nowhere,Nowhere,99,1,none,Not on map,feeder-only

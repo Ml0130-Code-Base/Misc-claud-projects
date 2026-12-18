@@ -1,0 +1,3 @@
+corridor_id,name,routes_1946,modern_routes,rail_brt_status,verdict_text,verdict_class
+alpha,Alpha Street,1|2,15|15L,BRT open,Built as BRT,built-or-building
+beta,Beta Avenue,3,40,none,Leave as bus,leave

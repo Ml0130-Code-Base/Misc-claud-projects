@@ -37,6 +37,12 @@ Constraints that shape the approach:
 **RTD GTFS.** The static feed is at `https://www.rtd-denver.com/files/gtfs/google_transit.zip`. RTD asks users to accept a licence on its GTFS page before downloading, so an automated fetch may be refused and a manual download is the expected path. The Mobility Database listing (mdb-178) shows a service range ending 2026-06-06, which is stale, so the feed's own `calendar` dates have to be checked.
 
 **LODES.** The LODES8 Colorado directory (`https://lehd.ces.census.gov/data/lodes/LODES8/co/od/`) has `co_od_main_JT00` files for 2021 to **2024**. 2024 is the latest year available.
+
+**Re-check on 2026-11-23 (task 3.1):**
+- The RTD GTFS URL now redirects (308) to `https://www.rtd-denver.com/api/download?feedType=gtfs&filename=google_transit.zip`, which itself returns a 307. It is still a manual download.
+- The tundria 1946 route list is at `http://tundria.com/trams/USA/Denver-1946.php`. It must be fetched over plain HTTP, because its HTTPS certificate is issued for another host. It lists 20 streetcar routes as of 13 May 1946.
+
+See `NOTES.md` for details.
 - **Hand-curated inputs:** the corridor verdicts and the 2024/2019 ridership figures come from the scorecard, which is curated by hand in the chat Project. This repo consumes them; it does not recompute them.
 - **Output:** one static HTML page, with no server and no database.
 

@@ -1,0 +1,3 @@
+# Standard library only. See design decision 2 in
+# openspec/changes/add-gis-overlay/design.md: add `shapely` here only if the
+# stdlib geometry in scripts/geo.py proves too slow or fragile.
